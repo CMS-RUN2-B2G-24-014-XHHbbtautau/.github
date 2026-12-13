@@ -11,7 +11,7 @@ HEPData record: [ins3112692](https://www.hepdata.net/record/ins3112692).
 | 1–2, 4 | [FinalStateHHbbtt](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau/FinalStateHHbbtt) | Skims, JEC/JER and MET corrections, event selection, fastMTT, Data/MC plots, Combine input shapes, HEPData inputs. **Its README documents the full chain.** |
 | 3 | [ReweightNanoAOD](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau/ReweightNanoAOD) | Event weights, scale factors and weight systematics (`WeightAndSystematics.py`) |
 | 5 | [XHHbbtt_StatisticalAnalysis](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau/XHHbbtt_StatisticalAnalysis) | Datacards, fits, impacts, asymptotic and Full CLs limits (`lxplus_FullCLs/`). Merged toys are in its [release](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau/XHHbbtt_StatisticalAnalysis/releases) |
-| 5 | [FullCLs_scripts_XHbbtautau](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau/FullCLs_scripts_XHbbtautau) | Full CLs (toy) driver scripts for lxplus, `forApproval` version (final versions are in XHHbbtt_StatisticalAnalysis `lxplus_FullCLs/`) |
+| 5 | [FullCLs_scripts_XHbbtautau](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau/FullCLs_scripts_XHbbtautau) | Full CLs (toy) scripts. Used for the Graviton toys and Radion 1000/1200 GeV of the final result; the other Radion toys and all outputs are in XHHbbtt_StatisticalAnalysis `lxplus_FullCLs/` |
 | 6 | [B2G-24-014_HEPData](https://github.com/CMS-RUN2-B2G-24-014-XHHbbtautau/B2G-24-014_HEPData) | Scripts that build the HEPData record. Official copy: [cms-b2g-hepdata/b2g-24-014](https://gitlab.cern.ch/cms-b2g-hepdata/b2g-24-014) (CERN GitLab) |
 
 ## Not on GitHub
